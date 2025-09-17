@@ -7,6 +7,6 @@
 
 tranfer = 50 
 
- bank= 12.45
+bank= 12.45
 
-print(float(tranfer) bank 
+print (float(tranfer) bank 
