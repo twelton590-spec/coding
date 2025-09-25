@@ -3,7 +3,7 @@
 #code
 
 print("The computer lab is in room" +str(105))
-printIUnt("100) + 100")
+print(str(100) + " + 100")
 #syntax error = the computer has detected an issue 
 #with how you wrote your code , conmmenditions 
 

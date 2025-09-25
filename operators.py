@@ -18,9 +18,9 @@ print(438.98*10)
 
 age = 15
 print()
-age += 1.5)
-age +=3
-print() 1 and "ian"== "ian")
+age += 1.5
+age += 3
+print(1 and "ian" == "ian")
 #the AND operator checks to see BOTH condititon are true 
 #If BOTH are TRUE the answer is TRUE
 #The OR opertaor checks if ONE of the conditions is TRUe.

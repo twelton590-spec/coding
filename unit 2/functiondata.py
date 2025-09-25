@@ -31,7 +31,10 @@ def dollarConveter(dollar):
 dollarConveter(4)
 
 
-def (dollarConveter + 300)
+
+# Example of calling dollarConveter with 300
+dollarConveter(300)
+dollarConveter(300)
 
   
 

@@ -63,6 +63,6 @@ y = 20.
 ("x = 15") 
 ("y + 20")
 
-def calcucate 
- print("x = 15")
-print("y + 20")
+def calculate():
+    print("x = 15")
+    print("y + 20")
