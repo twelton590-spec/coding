@@ -48,5 +48,5 @@ def addItemForCollage(lsits):
             numbersList.sort()
             print(numbersList)
 
-            addAndSort(numbeersList)
+            addAndSort(numbersList)
 
