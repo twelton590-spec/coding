@@ -48,8 +48,8 @@ def numberListLoop():
 userNumber = input ("Type in a number:")
 while userNumber != "quite":
       newNumber = int(userNumber)
-      numberList.append(newNumber)
-      print(numberList)
+      numberLoop.append(newNumber)
+      print(numberLoop)
       userNumber = input ("Type is a number:")
 else:
       print("Loop has stopped.")
@@ -63,5 +63,22 @@ def whileLoop
 
 
 
+#function 
+#loop
 
 
+
+def numberGuessingGame():
+      correctNumber = 7
+      userGuess = input("please guess a number")
+      while userGuess = int(unput("please guess a number:"))
+           if userGuess . correctnumber: 
+            print("your guess is too low")
+           else:
+                print("your guess is too high.")
+                userGuess + int("please guess a number")
+                              
+      else: 
+      print("you guess the correct number!")
+
+      numberGuessingGame()
