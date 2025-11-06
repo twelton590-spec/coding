@@ -68,7 +68,7 @@ def whileLoop
 
 
 
-def numberGuessingGame():
+def numberGuessingGame():                                              
       correctNumber = 7
       userGuess = input("please guess a number")
       while userGuess = int(unput("please guess a number:"))
@@ -81,4 +81,27 @@ def numberGuessingGame():
       else: 
       print("you guess the correct number!")
 
-      numberGuessingGame()
+      numberGuessingGame()  
+
+
+def tf():
+     for x in range =(3):
+      print("true or false: 3 is greater than 2") 
+      answer = input()
+      if another != 'true' # pyright: ignore[reportUndefinedVariable]
+      print('wrong try again')
+      
+
+
+
+
+
+
+
+
+
+
+for x in range(5):
+     word = input("please type in a word")
+     print(word)
+     
