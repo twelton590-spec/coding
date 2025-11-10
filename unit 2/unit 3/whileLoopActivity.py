@@ -19,7 +19,6 @@ def numberLoop():
 
 
       numberInput = input ("please enter a number")
-else
 print('loop has endes')
 print('code is working 4$4')
 
@@ -101,7 +100,41 @@ def tf():
 
 
 
-for x in range(5):
-     word = input("please type in a word")
-     print(word)
+# looping through string
+word = 'python'
+for letter in word:
+     print(letter)
+     if letter == "p":
+          print('old you mean paper?')
+      
+      
+  
+          
+
+
+
+
+
+
+
+
+
+          #looping through lists number 
+          shoppingPrics =[3.00 , 5.40 , 7.20 , 9.00]
+          total = 0 
+          for items in shoppingPrics:
+               total += items 
+
+print (total)
+
+
+studentBody = ['a' , 'b' , 'c']
+present = []
+tardy = []
+absent = []
+for student in  studentBody:
+     # if scammed in add to present list 
+     # else add to absent list
+     print ('')
+          
      

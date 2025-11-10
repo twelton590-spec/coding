@@ -1,0 +1,11 @@
+def StudentIem(classwork , homeworkassigment): 
+    if StudentIem in classwork:
+        return True
+    else: 
+        return False
+    
+def my_functions(a):
+    print ("Hello",a)
+my_functions("a") # "a" is an argument 
+
+
