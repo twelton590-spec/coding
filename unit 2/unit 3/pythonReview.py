@@ -9,3 +9,11 @@ def my_functions(a):
 my_functions("a") # "a" is an argument 
 
 
+
+
+
+
+
+
+
+for x in range(10):
