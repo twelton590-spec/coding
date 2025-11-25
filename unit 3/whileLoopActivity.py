@@ -24,17 +24,17 @@ print('code is working 4$4')
 
 numberLoop()
 
-1 = 1
-while I < 10: 
-      print(I)
+i = 1
+while i < 10: 
+      print(i)
       print("beginning of story")
       x= input ("type something")
       print ('middle of story')
       y= input ("type something else")
       print(' end of story')
       z= input ('write 1 more time')
-      i+= 1 
-      print (I)
+      i += 1 
+      print (i)
 
 
 # create a function 
@@ -43,21 +43,24 @@ while I < 10:
 # loop stops when the user enters quit 
 
 def numberListLoop():
-(numberListLoop) = []
-userNumber = input ("Type in a number:")
-while userNumber != "quite":
-      newNumber = int(userNumber)
-      numberLoop.append(newNumber)
-      print(numberLoop)
-      userNumber = input ("Type is a number:")
-else:
-      print("Loop has stopped.")
+    numberList = []
+    userNumber = input ("Type in a number:")
+    while userNumber != "quite":
+        newNumber = int(userNumber)
+        numberList.append(newNumber)
+        print(numberList)
+        userNumber = input ("Type in a number:")
+    print("Loop has stopped.")
 
 
 numberListLoop()       
 
-def whileLoop 
-
+"""
+A placeholder function for demonstrating the use of while loops.
+Currently, this function does not implement any functionality.
+"""
+def whileLoop():
+     pass 
 
 
 
@@ -70,7 +73,7 @@ def whileLoop
 def numberGuessingGame():                                              
       correctNumber = 7
       userGuess = input("please guess a number")
-      while userGuess = int(unput("please guess a number:"))
+      while userGuess != int(input("please guess a number:")):
            if userGuess . correctnumber: 
             print("your guess is too low")
            else:
@@ -78,17 +81,16 @@ def numberGuessingGame():
                 userGuess + int("please guess a number")
                               
       else: 
-      print("you guess the correct number!")
-
+             print('you guessed the correct number!')
       numberGuessingGame()  
 
 
 def tf():
-     for x in range =(3):
-      print("true or false: 3 is greater than 2") 
-      answer = input()
-      if another != 'true' # pyright: ignore[reportUndefinedVariable]
-      print('wrong try again')
+     for x in range(3):
+          print("true or false: 3 is greater than 2") 
+          answer = input()
+          if answer != 'true':  # pyright: ignore[reportUndefinedVariable]
+               print('wrong try again')
       
 
 
