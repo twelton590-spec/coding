@@ -21,3 +21,7 @@ def quiz():
                 print("the correct answer is", correct_answer)
                 print()
                 print("your final score is", score, "but better luck next time!")
+                print("your fina score is ", score, "out of", len(questions)) 
+
+
+                
