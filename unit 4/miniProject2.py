@@ -28,13 +28,13 @@ def gpa_calculator():
     elif average_grade >= 60:
         letter_grade = "D"
     else: average_grade >= 50 
-    letter_grade = "F"
+    letter_grade = "f"
+ 
+ 
+
+    
 
 
 
 
         
-
-            
-         
- 
