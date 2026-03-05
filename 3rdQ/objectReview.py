@@ -39,3 +39,40 @@ def studentclass(name, age, grade, studentid):
 student1 = studentclass('King', 20, 'A', 1001)
 student1.study()
 studentclass('Queen', 21, 'B', 1002).attendclass()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# create a video game character class function. this function
+# should create a basic video game character object '
+
+class VCG:
+    def __init__(self, name, health, attack, defense):
+        self.name = name
+        self.health = health
+        self.attack = attack
+        self.defense = defense
+
+    def attack_character(self, other):
+        damage = max(0, self.attack - other.defense)
+        other.health -= damage
+        print(f"{self.name} attacks {other.name} for {damage} damage!")
+
+    def defend_character(self):
+        print(f"{self.name} is defending!")
+
+    def is_alive(self):
+        return self.health > 0 
