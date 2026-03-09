@@ -15,6 +15,23 @@ print( random.randint(1,10))
 # modulues/ iberaries help us to speep up develolpment time and write less code.
 # because someone already wrote it for us. 
 
-#
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 

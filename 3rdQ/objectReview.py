@@ -21,58 +21,40 @@
 
 
 
-def studentclass(name, age, grade, studentid):
-    class Student:
-        def __init__(self, name, age, grade, studentid):
-            self.name = name
-            self.age = age
-            self.grade = grade
-            self.studentid = studentid
-        def study(self):
-            print(self.name + ' is studying')
-        def attendclass(self):
-            print(self.name + ' is attending class')
-        def takeexam(self):
-            print(self.name + ' is taking a exam')
-    return Student(name, age, grade, studentid)
 
-student1 = studentclass('King', 20, 'A', 1001)
-student1.study()
-studentclass('Queen', 21, 'B', 1002).attendclass()
+import random 
 
+class student:
+	def __init__(self, age, school, name, in_uniform):
+		self.age = age
+		self.school = school
+		self.name = name
+		self.in_uniform = in_uniform
+	
+	def is_in_uniform(self):
+		return self.in_uniform
+	
+	def get_age(self):
+		return self.age
+	
+	def get_school(self):
+		return self.school
 
+student1 = student(20, 'college', 'Billy', False)
 
+print(student1.name)
 
-
-
-
-
+print(student1.is_in_uniform())
 
 
 
 
+ 
 
 
 
 
 
-# create a video game character class function. this function
-# should create a basic video game character object '
 
-class VCG:
-    def __init__(self, name, health, attack, defense):
-        self.name = name
-        self.health = health
-        self.attack = attack
-        self.defense = defense
 
-    def attack_character(self, other):
-        damage = max(0, self.attack - other.defense)
-        other.health -= damage
-        print(f"{self.name} attacks {other.name} for {damage} damage!")
 
-    def defend_character(self):
-        print(f"{self.name} is defending!")
-
-    def is_alive(self):
-        return self.health > 0 
