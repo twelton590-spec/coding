@@ -7,6 +7,8 @@
  
 from pyexpat import model
 
+from matplotlib.style import use
+
 
 class car:
     def __init__(self, name, brand):
@@ -20,6 +22,9 @@ class car:
 def colordetails(self):
     print(self.model + ' goes 50 miles per hour')
 
+    import moduleActivity
+   
+    use rModule_p2.drive()
          
 
     
