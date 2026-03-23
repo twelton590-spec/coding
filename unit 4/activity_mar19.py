@@ -9,14 +9,12 @@
 # each method should do one of the following; 
 # 1 method must do some type of operation with data; an arithmetic, logical, or comparison operation
 # 1 method must take in a parameter and do some operation on the parameter
-# 1 method must do some type of conditional (if/else) logic. 
+# 1 method must do some type of conditional (if/else) logic.
 
 
 
 
-from enum import unique
-import networkx
-from sympy import python
+
 
 
 # The difference between a python class and a python object is that a class is a blueprint or template.
@@ -30,6 +28,7 @@ class car:
         self.year = year
         self.color = color
         self.mileage = mileage
+
     def drive(self, distance):
         self.mileage += distance
         return self.mileage
